@@ -44,4 +44,4 @@ The main goal was to practice HTML and CSS by designing and building a multi-pag
 
 ## Author
 
-[Your GitHub Username]
+[rel]
