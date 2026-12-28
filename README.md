@@ -1,5 +1,7 @@
 # FITUP - E-commerce Website
 
+🌐 **[Live Demo — View Website](https://ncybort2-oss.github.io/FITUP-ecommerce-website/)**
+
 A multi-page e-commerce website focused on sports equipment and bicycles.
 
 ## About the Project
