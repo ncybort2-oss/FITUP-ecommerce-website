@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+
+<html lang="pl">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FITUP</title>
+<style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #000000;
+      padding: 10px 20px;
+    }
+
+    .logo {
+      height: 70px;
+    }
+    h1 {
+        font-family:"tahoma";
+        color: rgb(213, 213, 213);
+        letter-spacing: 12px;
+    }
+
+    .nav-buttons {
+      display: flex ;
+      gap: 15px;
+    }
+
+     .nav-buttons a {
+      text-decoration-line: none;
+      color: rgb(211, 211, 211);
+      background-color: #474849;
+      padding: 10px 15px;
+      border-radius: 55px;
+      transition: background-color 0.6s;
+    }
+
+    .nav-buttons a:hover {
+      background-color: #000000;
+    }
+    .slide {
+      display: flex;
+      width: 100%;
+    }
+
+    .slide-left, .slide-right {
+      width: 50%;
+    }
+
+    .slide-left {
+      background: #000000;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 40px;
+    }
+
+    .slide-left h1 {
+      font-size: 60px;
+      margin: 0;
+    }
+
+    .slide-left p {
+      font-size: 18px;
+    }
+
+    .slide-right img {
+      width: 100%;
+      height: 100%;
+    }
+
+    .products-section {
+      padding: 30px;
+    }
+
+    .section-title {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .products-row {
+      display: flex;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    .product {
+      width: 250px;
+      text-align: center;
+      
+    }
+
+    .product img {
+      width: 100%;
+      height: auto;
+    }
+
+    .product-name {
+      font-size: 14px;
+      margin-top: 8px;
+    }
+
+    .highlight {
+      color: #2d2de3;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+<div class="navbar">
+<!-- ЛОГОТИП -->
+<a href="about.html">
+<img alt="Logo" class="logo" src="../assets/images/images.png"/>
+</a>
+<h1>
+<a href="index.html" style="text-decoration: none; color: #dedede;">  FITUP </a>
+</h1>
+<!-- КНОПКИ -->
+<div class="nav-buttons">
+<a href="second-life.html">Second Life</a>
+<a href="bikes.html">Rowery</a>
+<a href="bestsellers.html">Bestsellery</a>
+<a href="services.html">Usługi</a>
+</div>
+</div>
+<!-- Слайдер -->
+<div class="slide">
+<div class="slide-left">
+<h1>-10%</h1>
+<p>z kodem <strong>HAPPY</strong><br/>na produkty w regularnej cenie</p>
+<p>tylko do <strong>06.05</strong> w aplikacji mobilnej</p>
+</div>
+<div class="slide-right">
+<img alt="Baner" src="../assets/images/defaut.avif">
+</img></div>
+</div>
+
+<!-- Рекомендуемые товары -->
+<div class="products-section">
+<div class="section-title">
+<span>Rekomendowane dla Ciebie</span> <a class="highlight" href="bestsellers.html">Bestsellery</a>
+</div>
+<div class="products-row">
+<div class="product">
+<a href="mountain-bike-mtb-st-530.html">
+<img src="../assets/images/8555876.avif"/>
+</a>
+<div class="product-name">ROWER GÓRSKI MTB ST 530 S 27,5" </div>
+</div>
+<div class="product">
+<a href="https://www.decathlon.pl/p/rower-gorski-mtb-rockrider-expl-540-29/_/R-p-329414">
+<img src="../assets/images/8607120.avif"/>
+</a>
+<div class="product-name">Rower górski MTB Rockrider EXPL 540 29"</div>
+</div>
+<div class="product">
+<a href="gravel-bike-triban-grvl-grx-af.html">
+<img src="../assets/images/8766972.avif"/>
+</a>
+<div class="product-name">Rower gravelowy Triban GRVL GRX AF 2x12</div>
+</div>
+<div class="product">
+<a href="https://www.decathlon.pl/p/rower-gravelowy-triban-grvl-discover-af-acolyte-1x8/_/R-p-342143">
+<img src="../assets/images/8752080.avif"/>
+</a>
+<div class="product-name">Rower gravelowy Triban GRVL Discover AF Acolyte 1x8</div>
+</div>
+<div class="product">
+<a href="https://www.decathlon.pl/p/rowerek-dzieciecy-2-w-1-btwin-500-discover-14/_/R-p-333346">
+<img src="../assets/images/8646306.avif"/>
+</a>
+<div class="product-name">Rowerek dziecięcy 2 w 1 Btwin 500 Discover 14"</div>
+</div>
+<div class="product">
+<a href="city-bike-elops-speed-920.html">
+<img src="../assets/images/second-life-rower-miejski-elops-speed-920-stan-doskonaly.avif"/>
+</a>
+<div class="product-name">Second Life - Rower miejski Elops Speed 920 - Stan Doskonały
+          </div>
+</div>
+</div>
+</div></body>
+</html>

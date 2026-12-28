@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+
+<html lang="pl">
+<head>
+<meta charset="UTF-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Second Life</title>
+<style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #000000;
+      padding: 10px 20px;
+    }
+
+    .logo {
+      height: 70px;
+    }
+    h1 {
+        font-family: "tahoma";
+        color: rgb(213, 213, 213);
+        letter-spacing: 12px;
+    }
+    h2 {
+        font-family: "tahoma";
+        color: rgb(0, 0, 0);
+        letter-spacing: 1px;
+        
+    }
+
+    .nav-buttons {
+      display: flex;
+      gap: 15px;
+    }
+
+     .nav-buttons a {
+      text-decoration-line: none;
+      color: rgb(211, 211, 211);
+      background-color: #474849;
+      padding: 10px 15px;
+      border-radius: 50px;
+      transition: background-color 0.3s;
+    }
+
+    .nav-buttons a:hover {
+      background-color: #000000;
+    }
+    h2 {
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    .popularne {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+    }
+
+    .main-image {
+      position: relative;
+    }
+
+    .main-image img,
+    .small-image img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .button-label {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      background-color: white;
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 14px;
+      text-decoration: none;
+      color: black;
+    }
+
+    .side-images {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .small-image {
+      position: relative;
+    }
+  </style>
+</head>
+<body>
+<div class="navbar">
+<!-- ЛОГОТИП -->
+<a href="about.html">
+<img alt="Logo" class="logo" src="../assets/images/images.png"/>
+</a>
+<h1>
+<a href="index.html" style="text-decoration: none; color: #dedede;">  FITUP </a>
+</h1>
+<!-- КНОПКИ -->
+<div class="nav-buttons">
+<a href="second-life.html">Second Life</a>
+<a href="bikes.html">Rowery</a>
+<a href="bestsellers.html">Bestsellery</a>
+<a href="services.html">Usługi</a>
+</div>
+<div>
+<h1>Second Life</h1>
+</div>
+</div>
+<h2>Popularne</h2>
+<div class="popularne">
+<!-- Большая картинка -->
+<div class="main-image">
+<a class="button-label" href="second-life-products.html">Produkty Second Life</a>
+<img alt="Second Life" src="../assets/images/unnamed(8)(2)-1500x1000.jpg"/>
+</div>
+<!-- Маленькие справа -->
+<div class="side-images">
+<div class="small-image">
+<a class="button-label" href="https://www.decathlon.pl/second-life/buy-back-home">Sprzedaj swój sprzęt sportowy</a>
+<img alt="Sprzedaj" src="../assets/images/загружено.jpg"/>
+</div>
+<div class="small-image">
+<a class="button-label" href="repair-service.html">Naprawa sprzętu</a>
+<img alt="Naprawa" src="../assets/images/samostoyatelnoe-obslujivanie-velosipeda-1-1-1.jpg"/>
+</div>
+</div>
+</div></body></html>
